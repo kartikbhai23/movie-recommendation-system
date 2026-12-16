@@ -105,7 +105,7 @@ npm run dev
 
 ## Credits
 
-- Built by [Raj Gaurav](https://github.com/kartikbhai23)
+- Built by [Kartik Pandey](https://github.com/kartikbhai23)
 - Movie data & images from [TMDb](https://www.themoviedb.org/)
 
 ---
